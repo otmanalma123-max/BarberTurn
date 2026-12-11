@@ -174,5 +174,5 @@ As a barber, I want to cancel a waiting ticket, so that absent customers do not 
 
 משימות הפרויקט ינוהלו לפי סדר עדיפות בכלי לניהול משימות.
 
-קישור לבאקלוג יתווסף לאחר יצירתו.
+[BarberTurn - Backlog](https://github.com/users/otmanalma123-max/projects/1)  
 
