@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1050" viewBox="0 0 1100 1050" font-family="Arial, sans-serif"><title>03   /   BarberTurn     •     Join queue  (UC-01)</title><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="48" text-anchor="start" font-size="29" fill="#153451" font-weight="700">03   /   BarberTurn     •     Join queue  (UC-01)</text>
+<rect x="15" y="80" width="150" height="48" rx="8" fill="#def4ef" stroke="#55768a" stroke-width="1.6"/>
+<text x="90" y="111" text-anchor="middle" font-size="19" fill="#006e68" font-weight="700">Customer</text>
+<path d="M90 128 L90 974" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="205" y="80" width="150" height="48" rx="8" fill="#def4ef" stroke="#55768a" stroke-width="1.6"/>
+<text x="280" y="111" text-anchor="middle" font-size="19" fill="#006e68" font-weight="700">Customer UI</text>
+<path d="M280 128 L280 974" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="407" y="80" width="150" height="48" rx="8" fill="#def4ef" stroke="#55768a" stroke-width="1.6"/>
+<text x="482" y="111" text-anchor="middle" font-size="19" fill="#006e68" font-weight="700">API</text>
+<path d="M482 128 L482 974" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="630" y="80" width="150" height="48" rx="8" fill="#def4ef" stroke="#55768a" stroke-width="1.6"/>
+<text x="705" y="111" text-anchor="middle" font-size="19" fill="#006e68" font-weight="700">QueueService</text>
+<path d="M705 128 L705 974" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="892" y="80" width="150" height="48" rx="8" fill="#def4ef" stroke="#55768a" stroke-width="1.6"/>
+<text x="967" y="111" text-anchor="middle" font-size="19" fill="#006e68" font-weight="700">SQLite</text>
+<path d="M967 128 L967 974" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M90 178 L280 178" stroke="#55768a" stroke-width="2" />
+<path d="M269 173 L280 178 L269 183" stroke="#153451" stroke-width="2" fill="#153451"/>
+<text x="185.0" y="169" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Tap Join</text>
+<path d="M280 226 L482 226" stroke="#55768a" stroke-width="2" />
+<path d="M471 221 L482 226 L471 231" stroke="#153451" stroke-width="2" fill="#153451"/>
+<text x="381.0" y="217" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Send requestId</text>
+<path d="M482 274 L705 274" stroke="#55768a" stroke-width="2" />
+<path d="M694 269 L705 274 L694 279" stroke="#153451" stroke-width="2" fill="#153451"/>
+<text x="593.5" y="265" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">joinQueue(requestId)</text>
+<path d="M705 322 L967 322" stroke="#55768a" stroke-width="2" />
+<path d="M956 317 L967 322 L956 327" stroke="#153451" stroke-width="2" fill="#153451"/>
+<text x="836.0" y="313" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">BEGIN IMMEDIATE</text>
+<path d="M705 370 L967 370" stroke="#55768a" stroke-width="2" />
+<path d="M956 365 L967 370 L956 375" stroke="#153451" stroke-width="2" fill="#153451"/>
+<text x="836.0" y="361" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Find by requestId</text>
+<rect x="550" y="390" width="520" height="165" stroke="#006e68" stroke-width="2" fill="none"/>
+<text x="562" y="415" text-anchor="start" font-size="17" fill="#006e68" font-weight="700">alt    [new request]</text>
+<path d="M705 460 L967 460" stroke="#55768a" stroke-width="2" />
+<path d="M956 455 L967 460 L956 465" stroke="#153451" stroke-width="2" fill="#153451"/>
+<text x="836.0" y="451" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Insert Waiting • auto ID</text>
+<path d="M550 475 L1070 475" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="562" y="501" text-anchor="start" font-size="17" fill="#006e68" font-weight="700">[known request]</text>
+<path d="M967 539 L705 539" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M716 534 L705 539 L716 544" stroke="#153451" stroke-width="2" fill="none"/>
+<text x="836.0" y="530" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Return existing ticket</text>
+<path d="M705 599 L967 599" stroke="#55768a" stroke-width="2" />
+<path d="M956 594 L967 599 L956 604" stroke="#153451" stroke-width="2" fill="#153451"/>
+<text x="836.0" y="590" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Count active tickets ahead</text>
+<path d="M705 644 L967 644" stroke="#55768a" stroke-width="2" />
+<path d="M956 639 L967 644 L956 649" stroke="#153451" stroke-width="2" fill="#153451"/>
+<text x="836.0" y="635" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">COMMIT</text>
+<path d="M967 688 L705 688" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M716 683 L705 688 L716 693" stroke="#153451" stroke-width="2" fill="none"/>
+<text x="836.0" y="679" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Saved</text>
+<path d="M705 735 L482 735" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M493 730 L482 735 L493 740" stroke="#153451" stroke-width="2" fill="none"/>
+<text x="593.5" y="726" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Ticket, status, ahead</text>
+<rect x="25" y="754" width="745" height="201" stroke="#006e68" stroke-width="2" fill="none"/>
+<text x="37" y="779" text-anchor="start" font-size="17" fill="#006e68" font-weight="700">alt    [reply received]</text>
+<path d="M482 818 L280 818" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M291 813 L280 818 L291 823" stroke="#153451" stroke-width="2" fill="none"/>
+<text x="381.0" y="809" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Confirmed ticket</text>
+<path d="M280 858 L90 858" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M101 853 L90 858 L101 863" stroke="#153451" stroke-width="2" fill="none"/>
+<text x="185.0" y="849" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Show position</text>
+<path d="M25 871 L770 871" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="40" y="898" text-anchor="start" font-size="17" fill="#006e68" font-weight="700">[connection lost]   Show warning. Retry with the same requestId.</text>
+<path d="M280 941 L482 941" stroke="#55768a" stroke-width="2" />
+<path d="M471 936 L482 941 L471 946" stroke="#153451" stroke-width="2" fill="#153451"/>
+<text x="381.0" y="932" text-anchor="middle" font-size="16" fill="#153451" font-weight="400">Retry join</text>
+<text x="550" y="998" text-anchor="middle" font-size="19" fill="#153451" font-weight="400">SQLite allows one writer at a time. A second join waits or retries after a timeout.</text>
+<text x="550" y="1027" text-anchor="middle" font-size="18" fill="#153451" font-weight="400">If saving fails, roll back. Never display an unconfirmed number. Poll every 5 seconds after joining.</text>
+</svg>

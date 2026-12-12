@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="675" viewBox="0 0 1100 675" font-family="Arial, sans-serif"><title>01   /   BarberTurn     •     Use cases</title><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="48" text-anchor="start" font-size="29" fill="#153451" font-weight="700">01   /   BarberTurn     •     Use cases</text>
+<rect x="190" y="80" width="720" height="505" rx="18" fill="#f5f9fb" stroke="#55768a" stroke-width="1.6"/>
+<text x="550" y="118" text-anchor="middle" font-size="23" fill="#006e68" font-weight="700">BarberTurn</text>
+<circle cx="98" cy="265" r="18" fill="#def4ef" stroke="#153451" stroke-width="2"/>
+<path d="M98 283 L98 346" stroke="#55768a" stroke-width="2" />
+<path d="M60 306 L136 306" stroke="#55768a" stroke-width="2" />
+<path d="M98 346 L68 390" stroke="#55768a" stroke-width="2" />
+<path d="M98 346 L128 390" stroke="#55768a" stroke-width="2" />
+<text x="98" y="425" text-anchor="middle" font-size="21" fill="#153451" font-weight="700">Customer</text>
+<circle cx="1002" cy="265" r="18" fill="#def4ef" stroke="#153451" stroke-width="2"/>
+<path d="M1002 283 L1002 346" stroke="#55768a" stroke-width="2" />
+<path d="M964 306 L1040 306" stroke="#55768a" stroke-width="2" />
+<path d="M1002 346 L972 390" stroke="#55768a" stroke-width="2" />
+<path d="M1002 346 L1032 390" stroke="#55768a" stroke-width="2" />
+<text x="1002" y="425" text-anchor="middle" font-size="21" fill="#153451" font-weight="700">Barber</text>
+<path d="M136 306 L218 221" stroke="#55768a" stroke-width="2" />
+<ellipse cx="373" cy="221" rx="155" ry="36" fill="#def4ef" stroke="#006e68" stroke-width="2"/>
+<text x="373" y="227" text-anchor="middle" font-size="18" fill="#153451" font-weight="400">Join queue</text>
+<path d="M136 306 L218 342" stroke="#55768a" stroke-width="2" />
+<ellipse cx="373" cy="342" rx="155" ry="36" fill="#def4ef" stroke="#006e68" stroke-width="2"/>
+<text x="373" y="348" text-anchor="middle" font-size="18" fill="#153451" font-weight="400">View number &amp; position</text>
+<path d="M136 306 L218 463" stroke="#55768a" stroke-width="2" />
+<ellipse cx="373" cy="463" rx="155" ry="36" fill="#def4ef" stroke="#006e68" stroke-width="2"/>
+<text x="373" y="469" text-anchor="middle" font-size="18" fill="#153451" font-weight="400">Check current status</text>
+<path d="M964 306 L882 175" stroke="#55768a" stroke-width="2" />
+<ellipse cx="727" cy="175" rx="155" ry="36" fill="white" stroke="#006e68" stroke-width="2"/>
+<text x="727" y="181" text-anchor="middle" font-size="18" fill="#153451" font-weight="400">Sign in</text>
+<path d="M964 306 L882 265" stroke="#55768a" stroke-width="2" />
+<ellipse cx="727" cy="265" rx="155" ry="36" fill="white" stroke="#006e68" stroke-width="2"/>
+<text x="727" y="271" text-anchor="middle" font-size="18" fill="#153451" font-weight="400">View queue &amp; current ticket</text>
+<path d="M964 306 L882 355" stroke="#55768a" stroke-width="2" />
+<ellipse cx="727" cy="355" rx="155" ry="36" fill="white" stroke="#006e68" stroke-width="2"/>
+<text x="727" y="361" text-anchor="middle" font-size="18" fill="#153451" font-weight="400">Call next customer</text>
+<path d="M964 306 L882 445" stroke="#55768a" stroke-width="2" />
+<ellipse cx="727" cy="445" rx="155" ry="36" fill="white" stroke="#006e68" stroke-width="2"/>
+<text x="727" y="451" text-anchor="middle" font-size="18" fill="#153451" font-weight="400">Finish service</text>
+<path d="M964 306 L882 535" stroke="#55768a" stroke-width="2" />
+<ellipse cx="727" cy="535" rx="155" ry="36" fill="white" stroke="#006e68" stroke-width="2"/>
+<text x="727" y="541" text-anchor="middle" font-size="18" fill="#153451" font-weight="400">Cancel waiting ticket</text>
+<text x="550" y="632" text-anchor="middle" font-size="20" fill="#153451" font-weight="400">Concurrent joins receive distinct numbers. Retrying the same request returns the same ticket.</text>
+</svg>

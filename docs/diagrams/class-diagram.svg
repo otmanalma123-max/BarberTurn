@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660" font-family="Arial, sans-serif"><title>02   /   BarberTurn     •     Class diagram</title><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="48" text-anchor="start" font-size="29" fill="#153451" font-weight="700">02   /   BarberTurn     •     Class diagram</text>
+<rect x="40" y="105" width="425" height="306" rx="0" fill="white" stroke="#55768a" stroke-width="1.6"/>
+<rect x="40" y="105" width="425" height="51" rx="0" fill="#def4ef" stroke="#55768a" stroke-width="1.6"/>
+<text x="252.5" y="138" text-anchor="middle" font-size="21" fill="#006e68" font-weight="700">QueueService</text>
+<text x="56" y="187" text-anchor="start" font-size="18" fill="#153451" font-weight="400">− db : SQLite</text>
+<text x="56" y="220" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ joinQueue(requestId) : QueueTicket</text>
+<text x="56" y="253" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ getQueueStatus(requestId) : StatusView</text>
+<text x="56" y="286" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ getWaitingList() : QueueTicket[*]</text>
+<text x="56" y="319" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ callNext()</text>
+<text x="56" y="352" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ finishService(id)</text>
+<text x="56" y="385" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ cancelTicket(id)</text>
+<path d="M40 199 L465 199" stroke="#55768a" stroke-width="2" />
+<rect x="635" y="105" width="425" height="306" rx="0" fill="white" stroke="#55768a" stroke-width="1.6"/>
+<rect x="635" y="105" width="425" height="51" rx="0" fill="#def4ef" stroke="#55768a" stroke-width="1.6"/>
+<text x="847.5" y="138" text-anchor="middle" font-size="21" fill="#006e68" font-weight="700">QueueTicket</text>
+<text x="651" y="187" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ id : Integer {unique}</text>
+<text x="651" y="220" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ requestId : String {unique}</text>
+<text x="651" y="253" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ createdAt : DateTime</text>
+<text x="651" y="286" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ status : TicketStatus</text>
+<text x="651" y="319" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ startService()</text>
+<text x="651" y="352" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ complete()</text>
+<text x="651" y="385" text-anchor="start" font-size="18" fill="#153451" font-weight="400">+ cancel()</text>
+<path d="M635 298 L1060 298" stroke="#55768a" stroke-width="2" />
+<path d="M465 235 L635 235" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M624 230 L635 235 L624 240" stroke="#153451" stroke-width="2" fill="none"/>
+<text x="550" y="219" text-anchor="middle" font-size="19" fill="#153451" font-weight="400">«uses»</text>
+<rect x="635" y="420" width="425" height="207" rx="0" fill="white" stroke="#55768a" stroke-width="1.6"/>
+<rect x="635" y="420" width="425" height="51" rx="0" fill="#def4ef" stroke="#55768a" stroke-width="1.6"/>
+<text x="847.5" y="453" text-anchor="middle" font-size="21" fill="#006e68" font-weight="700">«enumeration» TicketStatus</text>
+<text x="651" y="502" text-anchor="start" font-size="18" fill="#153451" font-weight="400">Waiting</text>
+<text x="651" y="535" text-anchor="start" font-size="18" fill="#153451" font-weight="400">In Service</text>
+<text x="651" y="568" text-anchor="start" font-size="18" fill="#153451" font-weight="400">Completed</text>
+<text x="651" y="601" text-anchor="start" font-size="18" fill="#153451" font-weight="400">Cancelled</text>
+<path d="M847 411 L847 420" stroke="#55768a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M840 411 L847 420" stroke="#55768a" stroke-width="2" />
+<path d="M854 411 L847 420" stroke="#55768a" stroke-width="2" />
+<rect x="40" y="420" width="480" height="207" rx="8" fill="#f5f9fb" stroke="#55768a" stroke-width="1.6"/>
+<text x="60" y="457" text-anchor="start" font-size="19" fill="#153451" font-weight="700">QueueService is the Facade.</text>
+<text x="60" y="489" text-anchor="start" font-size="19" fill="#153451" font-weight="400">StatusView contains the ticket number,</text>
+<text x="60" y="521" text-anchor="start" font-size="19" fill="#153451" font-weight="400">status and number of people ahead.</text>
+<text x="60" y="553" text-anchor="start" font-size="19" fill="#153451" font-weight="400">SQLite serializes writes. Each request ID</text>
+<text x="60" y="585" text-anchor="start" font-size="19" fill="#153451" font-weight="400">maps to one ticket, even after a retry.</text>
+</svg>
